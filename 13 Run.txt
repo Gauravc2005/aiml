@@ -1,0 +1,9 @@
+Enter number of cities:
+4
+Enter cost matrix row by row:
+Row 0: 0 10 15 20
+Row 1: 10 0 35 25
+Row 2: 15 35 0 30
+Row 3: 20 25 30 0
+✅ 📤 Expected Output
+Minimum travelling cost: 80

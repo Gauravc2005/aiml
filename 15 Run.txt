@@ -1,0 +1,15 @@
+Enter number of characters:
+4
+Character 1: A
+Character 2: B
+Character 3: C
+Character 4: D
+Frequency of 'A': 10
+Frequency of 'B': 20
+Frequency of 'C': 30
+Frequency of 'D': 40
+✅ Expected Output (example)
+A → 110
+B → 111
+C → 10
+D → 0

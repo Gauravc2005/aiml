@@ -1,0 +1,19 @@
+Enter number of rows:
+5
+Enter number of columns:
+5
+
+Enter the grid row by row (0 = free path, 1 = obstacle):
+Row 0: 0 0 0 1 0
+Row 1: 1 0 0 1 0
+Row 2: 0 0 1 0 0
+Row 3: 0 1 0 0 0
+Row 4: 0 0 0 1 0
+
+Enter start position:
+Format -> row col:
+0 0
+
+Enter goal position:
+Format -> row col:
+4 4

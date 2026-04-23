@@ -1,0 +1,101 @@
+HOW TO RUN A JUPYTER NOTEBOOK (.ipynb) FILE IN VS CODE
+
+STEP 1: INSTALL REQUIRED SOFTWARE
+
+* Install Python (if not installed)
+* Install VS Code
+* Open VS Code → Go to Extensions
+* Install:
+
+  1. Python (by Microsoft)
+  2. Jupyter (by Microsoft)
+
+---
+
+STEP 2: INSTALL REQUIRED PACKAGES
+Open Terminal in VS Code and run:
+
+pip install ipykernel notebook jupyter
+
+Then run:
+
+python -m ipykernel install --user
+
+---
+
+STEP 3: OPEN THE NOTEBOOK FILE
+
+* Open VS Code
+* Go to File → Open File
+* Select your .ipynb file
+
+---
+
+STEP 4: SELECT PYTHON KERNEL
+
+* Click on “Select Kernel” (top right)
+* Choose: Python (your python.exe)
+
+If no kernel appears:
+
+* Click “Python Environments”
+* Or press Ctrl + Shift + P → Select “Python: Select Interpreter”
+
+---
+
+STEP 5: RUN THE CODE
+
+* Click ▶ (Run button) next to cell
+  OR
+* Press Shift + Enter
+
+---
+
+STEP 6: COMMON ERRORS & FIXES
+
+1. Kernel not showing:
+   → Run:
+   pip install ipykernel
+   python -m ipykernel install --user
+
+2. Notebook not opening (webview error):
+   → Close VS Code
+   → Press Windows + R
+   → Type: %APPDATA%\Code
+   → Delete folders: Cache, CachedData, GPUCache
+   → Restart VS Code
+
+3. Still not working:
+   → Reinstall Python & Jupyter extensions
+
+---
+
+STEP 7: BACKUP METHOD (ALWAYS WORKS)
+Run Jupyter in browser:
+
+jupyter notebook
+
+* Open file in browser
+* Press Shift + Enter to run
+
+---
+
+STEP 8: CONVERT TO PYTHON FILE (OPTIONAL)
+To run without Jupyter:
+
+jupyter nbconvert --to script filename.ipynb
+
+Then run:
+
+python filename.py
+
+---
+
+NOTE:
+
+* Always use correct Python interpreter
+* Prefer using only one Python version to avoid confusion
+
+---
+
+END
